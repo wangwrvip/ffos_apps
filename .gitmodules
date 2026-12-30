@@ -19,3 +19,6 @@
 [submodule "ffos_ioteg_hpm"]
 	path = ffos_ioteg_hpm
 	url = https://github.com/wangwrvip/ffos_ioteg_hpm.git
+[submodule "ffos_tshark"]
+	path = ffos_tshark
+	url = https://github.com/wangwrvip/ffos_tshark.git

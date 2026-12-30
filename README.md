@@ -13,6 +13,7 @@ FFOS 应用集合的父仓库（Git submodules）。父仓库不保存各应用�
 | `ffos_ioteg_hpm` | https://github.com/wangwrvip/ffos_ioteg_hpm.git（私有仓库） |
 | `ffos_modbus_slave` | https://github.com/wangwrvip/ffos_app_modbus_tool.git |
 | `ffos_tailscale` | https://github.com/wangwrvip/ffos_app_tailscale.git |
+| `ffos_tshark` | https://github.com/wangwrvip/ffos_tshark.git |
 
 父仓库远端：https://github.com/wangwrvip/ffos_apps.git
 
@@ -53,7 +54,7 @@ git push
 git submodule update --init --recursive
 ```
 
-`git submodule update` 默认以 detached HEAD 检出父仓库记录的版本；要继续在应用里开发，先切回对应分支（各应用当前分支：`main` 为 comtocom、frpc、tailscale，`master` 为 ddns-go、docker、ioteg_hpm、modbus_slave）。
+`git submodule update` 默认以 detached HEAD 检出父仓库记录的版本；要继续在应用里开发，先切回对应分支（各应用当前分支：`main` 为 comtocom、frpc、tailscale，`master` 为 ddns-go、docker、ioteg_hpm、modbus_slave、tshark）。
 
 ## 常用检查
 
