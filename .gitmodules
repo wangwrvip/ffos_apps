@@ -1,0 +1,21 @@
+[submodule "ffos_comtocom"]
+	path = ffos_comtocom
+	url = https://github.com/wangwrvip/ffos_app_comtocom.git
+[submodule "ffos_frpc"]
+	path = ffos_frpc
+	url = https://github.com/wangwrvip/ffos_app_frpc.git
+[submodule "ffos_modbus_slave"]
+	path = ffos_modbus_slave
+	url = https://github.com/wangwrvip/ffos_app_modbus_tool.git
+[submodule "ffos_tailscale"]
+	path = ffos_tailscale
+	url = https://github.com/wangwrvip/ffos_app_tailscale.git
+[submodule "ffos_docker"]
+	path = ffos_docker
+	url = https://github.com/wangwrvip/ffos_docker.git
+[submodule "ffos_ddns-go"]
+	path = ffos_ddns-go
+	url = git@github.com:wangwrvip/ffos_ddns-go.git
+[submodule "ffos_ioteg_hpm"]
+	path = ffos_ioteg_hpm
+	url = http://192.168.50.180:8080/IOTEG/IOTEG_HPM.git
