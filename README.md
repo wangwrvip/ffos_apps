@@ -7,10 +7,10 @@ FFOS 应用集合的父仓库（Git submodules）。父仓库不保存各应用�
 | 子模块（目录） | 独立仓库地址 |
 | --- | --- |
 | `ffos_comtocom` | https://github.com/wangwrvip/ffos_app_comtocom.git |
-| `ffos_ddns-go` | git@github.com:wangwrvip/ffos_ddns-go.git |
+| `ffos_ddns-go` | https://github.com/wangwrvip/ffos_ddns-go.git |
 | `ffos_docker` | https://github.com/wangwrvip/ffos_docker.git |
 | `ffos_frpc` | https://github.com/wangwrvip/ffos_app_frpc.git |
-| `ffos_ioteg_hpm` | http://192.168.50.180:8080/IOTEG/IOTEG_HPM.git |
+| `ffos_ioteg_hpm` | https://github.com/wangwrvip/ffos_ioteg_hpm.git（私有仓库） |
 | `ffos_modbus_slave` | https://github.com/wangwrvip/ffos_app_modbus_tool.git |
 | `ffos_tailscale` | https://github.com/wangwrvip/ffos_app_tailscale.git |
 
@@ -65,6 +65,5 @@ git submodule foreach git status  # 查看各应用工作区状态
 ## 注意事项
 
 - 子模块目录内不要执行 `git add`/`git commit` 提交到父仓库，只在应用自己的仓库里提交后再回到父仓库提交版本指针。
-- `ffos_ioteg_hpm` 的远端是内网地址，需要能访问 `192.168.50.180:8080` 才能拉取/推送。
-- `ffos_ddns-go` 使用 SSH 协议，需要已配置 GitHub SSH Key。
+- `ffos_ioteg_hpm` 是私有仓库，需要使用有权限的 GitHub 账号（HTTPS 凭证或 token）才能拉取/推送。
 - 父仓库只记录已提交的提交号；应用目录中未提交的改动不会随父仓库同步。

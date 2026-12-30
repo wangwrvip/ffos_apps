@@ -15,7 +15,7 @@
 	url = https://github.com/wangwrvip/ffos_docker.git
 [submodule "ffos_ddns-go"]
 	path = ffos_ddns-go
-	url = git@github.com:wangwrvip/ffos_ddns-go.git
+	url = https://github.com/wangwrvip/ffos_ddns-go.git
 [submodule "ffos_ioteg_hpm"]
 	path = ffos_ioteg_hpm
-	url = http://192.168.50.180:8080/IOTEG/IOTEG_HPM.git
+	url = https://github.com/wangwrvip/ffos_ioteg_hpm.git
